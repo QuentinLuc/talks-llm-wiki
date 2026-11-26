@@ -1,0 +1,12 @@
+{
+ "_comment": "Optional manual curation for make_manifest.py. Keys are transcript file names or video titles.",
+ "exclude": {
+  "Some Talk Outside Our Scope by Jane Doe.md": "out of scope for our team"
+ },
+ "include": [
+  "A Short Lightning Talk Worth Keeping by John Doe.md"
+ ],
+ "track": {
+  "Welcome to the Conference by The Organiser.md": "Opening keynote"
+ }
+}

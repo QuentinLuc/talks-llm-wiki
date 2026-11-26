@@ -1,0 +1,23 @@
+# Template repo: code only. A wiki built from it lives in its own folder (see README, step 1).
+# The generated content belongs to the talks' owners: never commit it here.
+raw/
+wiki/
+CLAUDE.md
+tools/events.json
+tools/talks.json
+tools/lanes.json
+tools/lanes-plan.json
+tools/build-state.json
+tools/model-test/
+tools/restructure-out/
+tools/.venv/
+__pycache__/
+.obsidian/
+.DS_Store
+# outputs of the transcripts/ scripts
+transcripts/raw/
+transcripts/transcripts/
+transcripts/cache/
+manifest*.json
+*.info.json
+*.json3
